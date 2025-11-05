@@ -1,7 +1,9 @@
 site_name: My Docs
+site_url: https://perso.liris.cnrs.fr/francoise.conil/my-mkdocs-site/
 nav:
   - Accueil: index.md
   - Conférences:
     - Conférence PyLadiesCon: conferences/pyladiescon.md
     - Conférence PyConFR: conferences/pyconfr.md
-theme: readthedocs
+theme:
+  name: material
