@@ -1,0 +1,7 @@
+site_name: My Docs
+nav:
+  - Accueil: index.md
+  - Conférences:
+    - Conférence PyLadiesCon: conferences/pyladiescon.md
+    - Conférence PyConFR: conferences/pyconfr.md
+theme: readthedocs
