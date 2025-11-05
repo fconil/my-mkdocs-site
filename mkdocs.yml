@@ -8,3 +8,5 @@ nav:
   - Extensions: extensions-mkdocs.md
 theme:
   name: material
+  features:
+    - navigation.tabs
