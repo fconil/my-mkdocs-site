@@ -37,3 +37,10 @@ theme:
         icon: material/weather-sunny
         name: Light mode
 
+extra:
+  # Social icons
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/fconil
+    - icon: simple/mastodon
+      link: https://framapiaf.org/@fcodvpt
