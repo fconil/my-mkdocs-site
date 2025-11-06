@@ -11,3 +11,6 @@ theme:
   features:
     - navigation.tabs
     - toc.integrate
+  palette:
+    primary: light blue
+    accent: pink
