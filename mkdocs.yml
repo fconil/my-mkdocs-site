@@ -1,16 +1,39 @@
 site_name: My Docs
 site_url: https://perso.liris.cnrs.fr/francoise.conil/my-mkdocs-site/
+
 nav:
   - Accueil: index.md
   - Conférences:
     - Conférence PyLadiesCon: conferences/pyladiescon.md
     - Conférence PyConFR: conferences/pyconfr.md
   - Extensions: extensions-mkdocs.md
+
 theme:
   name: material
+
   features:
     - navigation.tabs
     - toc.integrate
+
   font:
     text: Audiowide
     code: Source Code Pro
+
+  palette:
+
+    # Palette toggle for light mode (default)
+    - scheme: default
+      primary: light blue
+      accent: pink
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+
+    # Palette toggle for dark mode (slate)
+    - scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
