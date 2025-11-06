@@ -35,3 +35,22 @@ sont préfixées par `pymdownx` dans les déclarations, par exemple l'extension 
     Focus on your content and generate a responsive and searchable static site
 
 </div>
+
+## Mermaid
+
+``` mermaid
+---
+title: Déploiement MkDocs sur GitHub Pages
+---
+gitGraph
+   commit
+   commit
+   commit
+   branch gh-pages
+   commit
+   switch main
+   commit
+   commit
+   switch gh-pages
+   commit
+```
