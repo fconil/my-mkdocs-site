@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://perso.liris.cnrs.fr/francoise.conil/my-mkdocs-site/</loc>
+         <lastmod>2025-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://perso.liris.cnrs.fr/francoise.conil/my-mkdocs-site/extensions-mkdocs/</loc>
+         <lastmod>2025-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://perso.liris.cnrs.fr/francoise.conil/my-mkdocs-site/conferences/pyconfr/</loc>
+         <lastmod>2025-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://perso.liris.cnrs.fr/francoise.conil/my-mkdocs-site/conferences/pyladiescon/</loc>
+         <lastmod>2025-12-06</lastmod>
+    </url>
+</urlset>
